@@ -138,7 +138,15 @@ Uses React Context API with a `ThemeProvider`:
 
 ## 📷 Preview
 
-> (You can attach screenshots/gifs here showing all 3 themes in desktop and mobile)
+> <img width="1897" height="900" alt="image" src="https://github.com/user-attachments/assets/1f459fd5-abc1-4ac9-a5ff-e4f69c8af407" />
+<img width="1858" height="842" alt="image" src="https://github.com/user-attachments/assets/fb9e0025-3af2-4b43-b077-8c04cebc889b" />
+<img width="1897" height="827" alt="image" src="https://github.com/user-attachments/assets/fffcad75-cdf7-465c-914f-633a8a397647" />
+<img width="1872" height="842" alt="image" src="https://github.com/user-attachments/assets/951219f3-8362-4e6c-8c8e-7daa694f01bc" /><img width="422" height="785" alt="image" src="https://github.com/user-attachments/assets/9445870f-dee8-42ba-8785-78eb0c332625" />
+<img width="1906" height="912" alt="image" src="https://github.com/user-attachments/assets/a9bb0f2a-a9d9-4de7-93e0-2e04c4dceaa5" />
+
+
+
+
 
 ---
 
